@@ -4,9 +4,9 @@ Elle permet à l'enseignant d'obtenir une vue des étudiants inscrits à son cou
 > Pour en comprendre l'usage, nous vous invitons à consulter [cette séquence tirée du webinaire du 25 février 2025.](https://youtu.be/MD6SttLXock?t=5053)
 
 ## Procédure d'installation
-1. Vous devez installer le plugiciel [tool_recitapis-v1.0.13-beta.zip](https://github.com/SN-RECIT-formation-a-distance/moodle-tool_recitapis/releases/tag/v1.0.13-beta) ou la version plus récente.
+1. Vous devez installer le plugiciel [tool_recitapis-v1.0.13-beta.zip](https://github.com/cssbe-distance-learning/moodle-tool_recitapis/releases) ou la version plus récente.
 2. Une fois installé, vous devez créer votre clé API en suivant cette procédure: 
-[moodle-tool_recitapis](https://github.com/SN-RECIT-formation-a-distance/moodle-tool_recitapis)
+[moodle-tool_recitapis](https://github.com/cssbe-distance-learning/moodle-tool_recitapis)
 
 > Saisies d'écran ci-dessous:
 
