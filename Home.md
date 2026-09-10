@@ -1,4 +1,4 @@
-# CSSBE Distance Learning — Moodle Plugins Download Hub
+# Moodle Plugins Download Hub
 
 ### Step A
 * [theme_recit2](https://github.com/cssbe-distance-learning/moodle-theme_recit/releases/latest)
