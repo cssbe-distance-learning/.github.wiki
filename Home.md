@@ -29,5 +29,6 @@
 * [tiny_htmlbootstrapeditor](https://github.com/cssbe-distance-learning/moodle-tiny_htmlbootstrapeditor/releases/latest)
 * [tiny_recitautolink](https://github.com/cssbe-distance-learning/moodle-tiny_recitautolink/releases/latest)
 
-### (optional)
+### Optional
 * [local_disablerightclick](https://github.com/cssbe-distance-learning/moodle-local_disablerightclick/releases/latest)
+* [tool_recitapis](https://github.com/cssbe-distance-learning/moodle-tool_recitapis/releases/latest)
