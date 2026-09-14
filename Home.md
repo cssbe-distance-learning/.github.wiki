@@ -20,7 +20,7 @@
 * [mod_recitcahiertraces](https://github.com/cssbe-distance-learning/moodle-mod_recitcahiertraces/releases/latest)
 * [mod_tab](https://github.com/cssbe-distance-learning/moodle-mod_tab/releases/latest)
 * [tiny_recittakepicture](https://github.com/cssbe-distance-learning/moodle-tiny_recittakepicture/releases/latest)
-* [tool_htmlbootstrapeditor](https://github.com/cssbe-distance-learning/moodle-tool_htmlbootstrapeditor/releases)
+* [tool_htmlbootstrapeditor](https://github.com/cssbe-distance-learning/moodle-tool_htmlbootstrapeditor/releases/latest)
 
 ### Step C
 * [block_recitworkplan](https://github.com/cssbe-distance-learning/moodle-block_recitworkplan/releases/latest)
